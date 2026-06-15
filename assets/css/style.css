@@ -1,0 +1,140 @@
+:root {
+  --teal: #24ada7;
+  --accent: #7ebec5;
+  --dark: #2b2b2b;
+  --text: #444;
+  --light-bg: #f7f7f7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  background: #fff;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img { max-width: 100%; display: block; }
+
+/* Header */
+.site-header {
+  background: var(--teal);
+}
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+}
+.site-header nav a {
+  color: #fff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+}
+.site-header nav a:hover { text-decoration: none; opacity: 0.85; }
+
+/* Hero */
+.hero img { width: 100%; }
+
+/* Intro */
+.intro {
+  text-align: center;
+  padding: 48px 24px;
+  background: var(--light-bg);
+}
+.intro h1 {
+  font-size: 2.2rem;
+  margin: 0 0 16px;
+  color: var(--dark);
+}
+.intro h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 8px auto;
+  max-width: 700px;
+  color: var(--text);
+}
+
+/* Synopsis */
+.synopsis {
+  display: flex;
+  gap: 40px;
+  padding: 48px 24px;
+  flex-wrap: wrap;
+}
+.synopsis .poster {
+  flex: 0 0 320px;
+  max-width: 320px;
+}
+.synopsis .poster img {
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+.synopsis .text {
+  flex: 1;
+  min-width: 280px;
+}
+.synopsis h3 {
+  margin: 0 0 8px;
+  color: var(--teal);
+}
+.synopsis p { margin: 0 0 1em; }
+
+/* Quotes */
+.quotes {
+  display: flex;
+  gap: 24px;
+  padding: 48px 24px;
+  background: var(--dark);
+  color: #fff;
+  flex-wrap: wrap;
+}
+.quotes .quote {
+  flex: 1;
+  min-width: 220px;
+}
+.quotes h3 {
+  margin: 0 0 12px;
+  color: var(--accent);
+}
+.quotes p { margin: 0; font-size: 0.95rem; }
+
+/* Contact */
+.contact {
+  text-align: center;
+  padding: 48px 24px;
+}
+.contact h2 {
+  font-size: 1.4rem;
+  margin: 0 0 12px;
+  color: var(--dark);
+}
+
+/* Footer */
+.site-footer {
+  background: var(--teal);
+  color: #fff;
+  text-align: center;
+  padding: 20px 24px;
+  font-size: 0.85rem;
+}
+.site-footer a { color: #fff; text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .intro h1 { font-size: 1.6rem; }
+  .synopsis { flex-direction: column; }
+  .synopsis .poster { max-width: 100%; }
+}
